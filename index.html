@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeatNest Services</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="home">
+      <nav class="navbar">
+        <div class="logo">NeatNest</div>
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#booking">Booking</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="tag">Home cleaning & maintenance made simple</p>
+          <h1>Simple home care for busy families.</h1>
+          <p class="hero-description">
+            NeatNest helps users book simple cleaning and home maintenance services.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#booking">Book a Service</a>
+            <a class="btn btn-secondary" href="#services">Explore Services</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <h2>Why choose us</h2>
+          <ul>
+            <li>Trained service professionals</li>
+            <li>Simple booking process</li>
+            <li>Services for homes and apartments</li>
+          </ul>
+          <div class="hero-badge">
+            <span>24/7</span>
+            <p>booking support</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="services">
+        <div class="section-heading">
+          <p class="tag">Our services</p>
+          <h2>Essential services for a well-kept home</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="service-card">
+            <h3>Deep Cleaning</h3>
+            <p>Full cleaning for kitchens, bedrooms, and bathrooms.</p>
+          </article>
+
+          <article class="service-card">
+            <h3>Regular Housekeeping</h3>
+            <p>Regular visits to keep your home neat and comfortable.</p>
+          </article>
+
+          <article class="service-card">
+            <h3>Plumbing Fixes</h3>
+            <p>Support for leaks, drains, and small plumbing work.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="about-text">
+          <p class="tag">About us</p>
+          <h2>Built for simple and reliable home service booking</h2>
+        </div>
+
+        <div class="stats-box">
+          <div>
+            <h3>98%</h3>
+            <p>customer satisfaction</p>
+          </div>
+          <div>
+            <h3>30+</h3>
+            <p>service professionals</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="reviews">
+        <div class="section-heading">
+          <p class="tag">Reviews</p>
+          <h2>What customers say</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="service-card">
+            <h3>Priya S.</h3>
+            <p>The cleaning service was neat, quick, and easy to book.</p>
+          </article>
+
+          <article class="service-card">
+            <h3>Rahul M.</h3>
+            <p>I liked the simple website and smooth booking process.</p>
+          </article>
+
+          <article class="service-card">
+            <h3>Ananya R.</h3>
+            <p>The service team was polite and the work was done well.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section booking-section" id="booking">
+        <div class="section-heading">
+          <p class="tag">Book now</p>
+          <h2>Schedule a service in a few steps</h2>
+        </div>
+
+        <form class="booking-form" id="bookingForm">
+          <div class="input-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" />
+          </div>
+
+          <div class="input-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="service">Select Service</label>
+            <select id="service" name="service">
+              <option value="">Choose a service</option>
+              <option value="Deep Cleaning">Deep Cleaning</option>
+              <option value="Regular Housekeeping">Regular Housekeeping</option>
+              <option value="Plumbing Fixes">Plumbing Fixes</option>
+              <option value="Electrical Repairs">Electrical Repairs</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" name="date" />
+          </div>
+
+          <div class="input-group full-width">
+            <label for="message">Additional Notes</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Tell us any details about your home service needs"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Submit Booking</button>
+          <p class="form-message" id="formMessage"></p>
+        </form>
+
+        <div class="booking-list-card">
+          <h3>Recent booking requests</h3>
+          <ul class="booking-list" id="bookingList">
+            <li class="empty-booking">No booking requests yet.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <h2>NeatNest</h2>
+        <p>Reliable home cleaning & maintenance services for modern living.</p>
+      </div>
+      <p>&copy; 2026 NeatNest Services. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
